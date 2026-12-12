@@ -1,0 +1,23 @@
+# SteinMath Maroc
+
+> SteinMath est un projet éducatif marocain indépendant et 100% gratuit dédié à l'apprentissage des mathématiques pour le cycle secondaire collégial et qualifiant (cursus international BIOF en français). Il rassemble et structure à destination des élèves des cours complets en PDF, des résumés de chapitres, des séries d'exercices progressifs, des devoirs surveillés (contrôles continus) ainsi que des sujets d'examens locaux, régionaux et nationaux du Baccalauréat.
+
+## Informations Clés
+- **Site officiel** : https://steinmath.com
+- **Contact officiel** : contact@steinmath.com
+- **Langue des cours** : Français (Filière Internationale du Baccalauréat Marocain - BIOF)
+- **Public cible** : Élèves du Collège (1AC, 2AC, 3AC) et du Lycée (Tronc Commun, 1ère Bac, 2ème Bac) au Maroc
+- **Formats pédagogiques** : Fiches de cours PDF, résumés méthodologiques, séries d'exercices et sujets d'examens
+
+## Pages Principales
+- [Accueil SteinMath](https://steinmath.com/) : Présentation de la plateforme, derniers supports ajoutés et accès par cycle.
+- [Tous les Niveaux Scolaires](https://steinmath.com/niveaux) : Répertoire complet des 13 filières et niveaux scolaires du programme marocain.
+- [À Propos](https://steinmath.com/a-propos) : Mission pédagogique et indépendance éditoriale de SteinMath.
+- [Contact](https://steinmath.com/contact) : Formulaire de contact et adresse officielle contact@steinmath.com.
+- [Plan du Site XML (Sitemap)](https://steinmath.com/sitemap.xml) : Index complet de toutes les leçons, séries d'exercices et annales disponibles.
+
+## Cycles et Filières Couverts
+- **Cycle Collégial** : 1ère Année Collège (1AC), 2ème Année Collège (2AC), 3ème Année Collège (3AC) — Cours, Séries d'exercices, Devoirs Surveillés, Examens Locaux et Régionaux.
+- **Tronc Commun (TC)** : Tronc Commun Sciences (BIOF) et Tronc Commun Lettres.
+- **1ère Année Baccalauréat** : Sciences Mathématiques (1Bac SM), Sciences Expérimentales (1Bac SX), Sciences Économiques, Lettres & Sciences Humaines.
+- **2ème Année Baccalauréat** : 2 Bac Sciences Mathématiques (SM A & B), 2 Bac Sciences Physiques (PC) et SVT, 2 Bac Sciences Économiques, Lettres & Sciences Humaines — Cours, Séries d'exercices et Sujets d'Examens Nationaux (Session Normale et Rattrapage).

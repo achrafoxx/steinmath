@@ -1,0 +1,74 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/storage/*.key
+
+# Composer / npm dependencies
+vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Laravel runtime artefacts
+**/public/hot
+**/public/build/*
+!**/public/build/.gitkeep
+**/storage/framework/cache/**
+**/storage/framework/sessions/**
+**/storage/framework/views/**
+**/storage/framework/testing/**
+**/storage/app/private/**
+**/storage/logs/*
+!**/storage/logs/.gitignore
+**/bootstrap/cache/*.php
+**/bootstrap/cache/*.phpunit.result.cache
+**/.phpunit.result.cache
+**/.phpunit.cache/
+**/_ide_helper*.php
+**/.phpactor.json
+**/.mcp.json
+**/boost.json
+
+# Logs
+*.log
+**/error_log
+
+# Databases: never publish dumps or local copies
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+**/database/[hidden: stored credential].sqlite
+
+# Archives of the whole project
+*.zip
+*.tar
+*.tar.gz
+
+# Course material: PDFs and the folders that store them
+*.pdf
+**/lessons/pdfs/
+**/storage/app/public/lessons/imports/*
+!**/storage/app/public/lessons/imports/.gitignore
+
+# Deployed web root copies that duplicate storage/ or compiled vendor assets
+cpanel_deploy/public_html/storage/
+cpanel_deploy/public_html/js/
+cpanel_deploy/public_html/css/
+cpanel_deploy/public_html/fonts/
+cpanel_deploy/public_html/.well-known/
+
+# Deployment helpers that contain server-side bypass tokens
+cpanel_deploy/DEPLOYMENT_INSTRUCTIONS.txt
+cpanel_deploy/public_html/maint-activate.php
+cpanel_deploy/public_html/maint-deactivate.php
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
