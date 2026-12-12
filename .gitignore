@@ -66,6 +66,26 @@ cpanel_deploy/DEPLOYMENT_INSTRUCTIONS.txt
 cpanel_deploy/public_html/maint-activate.php
 cpanel_deploy/public_html/maint-deactivate.php
 
+# AI assistant instruction and context files (kept local, never published)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.windsurfrules
+.clinerules
+.aider*
+.copilot-instructions.md
+.cursor/
+.claude/
+.gemini/
+.antigravity/
+.ai/
+.codex/
+.continue/
+.windsurf/
+.mcp.json
+**/.mcp.json
+
 # OS / editor noise
 .DS_Store
 Thumbs.db
